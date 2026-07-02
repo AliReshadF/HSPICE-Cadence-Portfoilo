@@ -1,0 +1,22 @@
+libepva built by  synopsyshspmgr
+   synmake_pva_build  on Tue Jul 12 10:52:38 CST 2016  - p4:
+
+======================================
+HVA Verilog-A Modules (filename:line#)
+--------------------------------------
+ N  NFinFETIG_module (convertor.va:2)
+ N  PFinFETIG_module (convertor.va:34)
+ N  NFinFETIGtg_module (convertortg.va:2)
+ N  PFinFETIGtg_module (convertortg.va:34)
+--------------------------------------
+Total 4 module(s) loaded.
+======================================
+
+======================================
+Lists of Used Modules during GMD Setup
+--------------------------------------
+    PFinFETIG_module
+--------------------------------------
+Total 1 module(s) used.
+======================================
+

@@ -1,0 +1,105 @@
+ ****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: code.sp                                                           
+  Command line options: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\hspice.com -i code.sp -o C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\05_3_LPIG_Static_Power\code.lis
+  lic:  
+  lic: FLEXlm: v11.2.1 
+  lic: USER:   Ali Reshad           HOSTNAME: AliReshad 
+  lic: HOSTID: "00155dfd7c00"       PID:      7652 
+  lic: Using FLEXlm license file: 
+  lic: 27000@AliReshad 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad 
+  lic:   
+  **warning** Warning(s) associated with encrypted block(s) were suppressed due to encrypted content.
+
+ Loading pVA library C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\05_3_LPIG_Static_Power\code.pvadir\pvaRTL_win64.dll...
+ **info** *pvaI* Creating VA module (PFinFETIGtg_module) for instance XP8.X1 with gmd reduction
+
+ **info** *pvaI*        termCount=6 diwSize=19 probeSize=29 Qsize=0 Isize=4
+
+ End of GMD creation on Thu May 14 22:20:01 2026	
+
+
+ **info** *pvaI* Creating VA module (NFinFETIGtg_module) for instance XN4.X1 with gmd reduction
+
+ **info** *pvaI*        termCount=6 diwSize=19 probeSize=28 Qsize=0 Isize=4
+
+ End of GMD creation on Thu May 14 22:20:01 2026	
+
+
+  
+      
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 3         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\05_3_LPIG_Static_Power\code.pa0
+
+ ******
+ finfet
+
+ ****** dc transfer curves tnom=  25.000 temp=  25.000 ******
+ i1=-6.2311e-011
+ i2=-2.2448e-010
+ i3=-4.2720e-010
+ i4=-3.3481e-011
+ power1=-5.6080e-011
+ power2=-2.0203e-010
+ power3=-3.8448e-010
+ power4=-3.0133e-011
+ avg_static_power=-1.6818e-010
+
+          ***** job concluded
+1****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+ ******  
+ finfet
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    12
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =      88 # elements   =      53
+  # resistors   =       4 # capacitors =       1 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       8
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       8
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      24 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       8
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.00           1           0
+  dc sweep           0.02           4          66
+  readin             0.10
+  errchk             0.08
+  setup              0.00
+  output             0.00
+
+
+           peak memory used         55.61 megabytes
+           total cpu time            0.20 seconds
+           total elapsed time        0.36 seconds
+           job started at     22:20:01 05/14/2026
+           job ended   at     22:20:01 05/14/2026
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.16(s)

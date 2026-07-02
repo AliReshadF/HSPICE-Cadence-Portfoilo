@@ -1,0 +1,8 @@
+//OK 
+//NUMBER_OF_HEADER_LINES: 6
+//VERSION: 1
+//TOKEN_DELIMITER: "
+//TOKEN_SEPARATOR: " "
+//FORMAT: "time" "calibre version" "command line"
+"Sun Jan  4 02:22:57 2026 " "v2015.2_36.27" "-xrc -pdb -rcc -turbo 1 /home/work/Desktop/env65/Calibre/RUN/_calibre.rcx_"
+"Sun Jan  4 02:23:01 2026 " "v2015.2_36.27" "-xrc -fmt -all /home/work/Desktop/env65/Calibre/RUN/_calibre.rcx_"

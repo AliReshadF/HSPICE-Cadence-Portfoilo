@@ -1,0 +1,12 @@
+$DATA1 SOURCE='HSPICE' VERSION='L-2016.06-SP1 win64' PARAM_COUNT=0
+.TITLE 'hw 03 soal01'
+ av_power         tphl_1           tphl_2           tphl_3          
+ tplh_1           tplh_2           tplh_3           tpd             
+ pdp              stpow01          stpow02          stpow03         
+ stpow04          stpow05          stpow06          stpow07         
+ stpow08          static_power     temper           alter#          
+  5.021e-008       1.007e-011       9.886e-012       7.282e-012     
+  5.466e-012       7.366e-012       1.030e-011       1.030e-011     
+  5.170e-019       8.419e-012       2.640e-009       1.449e-008     
+  3.028e-009       1.579e-008       1.180e-009       1.506e-008     
+  6.409e-011       6.533e-009        25.0000        1               

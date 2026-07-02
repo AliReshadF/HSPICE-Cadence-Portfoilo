@@ -1,0 +1,59 @@
+
+ --------------------------------------------------------
+|                                                        |
+|             Synopsys Unified Verilog-A (pVA)           |
+|                                                        |
+|                 Machine Name: AliReshad                |
+| Copyright (c) 2013 Synopsys Inc., All Rights Reserved. |
+|                                                        |
+ --------------------------------------------------------
+
+libepva built by synopsyshspmgr synmake_pva_build  on Tue Jul 12 10:52:38 CST 2016 - p4:
+HSP_HOME:   C:\synopsys\Hspice_L-2016.06-SP1
+HSP_ARCH:   win64
+HSP_GCC :   C:\synopsys\Hspice_L-2016.06-SP1\GNU\win64\bin\gcc
+HSP_GCC_VER:   4.5.4
+Working-Dir: C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\02_1_TriGate_Average_Power
+Args:        -p hsp -t spi -f C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/02_1_TriGate_Average_Power/code.pvadir/pvaHDL.lis -o C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/02_1_TriGate_Average_Power/code.pvadir 
+
+### optimize mode ###
+Args: pva -p hsp -t spi -f C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/02_1_TriGate_Average_Power/code.pvadir/pvaHDL.lis -o C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/02_1_TriGate_Average_Power/code.pvadir
+
+Begin of pVA compiling on Thu May 14 22:35:08 2026	
+
+Parsing 'convertor.va'
+Parsing 'convertortg.va'
+
+End of pVA compiling on Thu May 14 22:35:08 2026	
+
+
+End of build pVA DB on Thu May 14 22:35:08 2026	
+
+
+C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\02_1_TriGate_Average_Power\code.pvadir\pvaRTL_win64.dll is reused
+
+End of pVA elaboration on Thu May 14 22:35:08 2026	
+
+*pvaI* Creating VA module (PFinFETIGtg_module) for instance XP8.X1 with gmd reduction
+*pvaI*        termCount=6 diwSize=19 probeSize=29 Qsize=0 Isize=4
+End of GMD creation on Thu May 14 22:35:08 2026	
+
+*pvaI* Creating VA module (NFinFETIGtg_module) for instance XN4.X1 with gmd reduction
+*pvaI*        termCount=6 diwSize=19 probeSize=28 Qsize=0 Isize=4
+End of GMD creation on Thu May 14 22:35:08 2026	
+
+*pvaI* minimum timestep = 5e-021
+
+			pVA malloc          0.115 Mbytes         1587 times
+			pVA calloc          6.335 Mbytes         4658 times
+			pVA realloc         0.009 Mbytes          100 times
+			pVA valloc          0.000 Mbytes            0 times
+			pVA alloca          0.000 Mbytes            0 times
+
+			pVA TOT-MEM         6.459 Mbytes         6345 times
+			pVA free                                  830 times
+			pVA strdup          0.000 Mbytes            0 times
+
+
+pVA concluded on Thu May 14 22:35:08 2026	
+

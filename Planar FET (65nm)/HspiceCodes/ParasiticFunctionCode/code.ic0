@@ -1,0 +1,55 @@
+* "simulator" "HSPICE" 
+* "version" "L-2016.06-SP1 win64"
+* "format" "HSP"
+* "rundate" "23:03:55 01/03/2026 "
+* "netlist" "code.sp "
+* "runtitle" "hw 03 soal01"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ 9 =   1.0178        
++ a =   0.            
++ b =   0.            
++ c =   0.            
++ n_10_m0_d =  70.1929m       
++ n_10_m1_s =  70.1929m       
++ n_11_m2_d =  70.5215m       
++ n_11_m3_s =  70.5215m       
++ n_12_m4_d = 114.9700n       
++ n_12_m5_s = 114.4458n       
++ n_2_m0_s =   1.2000        
++ n_2_m11_g =   1.2000        
++ n_2_m5_g =   1.2000        
++ n_2_m6_d =   1.2000        
++ n_2_m7_s =   1.2000        
++ n_4_m10_g =   1.2000        
++ n_4_m2_s =   1.2000        
++ n_4_m4_g =   1.2000        
++ n_4_m8_d =   1.2000        
++ n_4_m9_s =   1.2000        
++ n_a_m2_g =  80.0711p       
++ n_a_m8_g =  97.3434p       
++ n_b_m1_g =  52.7916p       
++ n_b_m3_g =  55.5883p       
++ n_b_m7_g = 131.2530p       
++ n_b_m9_g = 134.0495p       
++ n_c_m0_g =  80.0794p       
++ n_c_m6_g =  97.3521p       
++ n_f_m10_d = 220.6071n       
++ n_f_m11_s = 220.6071n       
++ n_f_m4_s = 217.7104n       
++ n_gnd_m0_b =  41.7277p       
++ n_gnd_m1_d =  99.9934p       
++ n_gnd_m3_d = 129.0175p       
++ n_gnd_m5_d =   1.8704n       
++ n_vdd_m10_s =   1.2000        
++ n_vdd_m11_d =   1.2000        
++ n_vdd_m6_s =   1.2000        
++ n_vdd_m7_d =   1.2000        
++ n_vdd_m8_s =   1.2000        
++ n_vdd_m9_d =   1.2000        
++ vdd =   1.2000        
+***   END: Saved Operating Point ***                     

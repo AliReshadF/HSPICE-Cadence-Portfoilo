@@ -1,0 +1,57 @@
+# CALIBRE-LVS DISCREPANCY VIEWER TCL FILE 
+# FILE: svdb/Simple_Function.dv
+dv_start unmatched                                
+dv_cell {Simple_Function} {Simple_Function} unmatched
+dv_obj_count -transformed_nets {9 8} -transformed_inst {3 3} -transformed_port {6 6}
+dv_discrep 1 {Incorrect Nets} -inst_count { 0 0}
+dv_discrep_line {Net } -lnet {9} {                                                     ** no similar net **}
+dv_discrep_line {}
+dv_discrep 2 {Incorrect Instances}
+dv_discrep_line {} -ldev {X0/M3} {} -lloc {(3.030,4.055)} {  MP(PCH)                               } -sdev {XI1/MM3} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {B} {                                                      } -sport {g} {: } -snet {B} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {2} {                                                      } -sport {s} {: } -snet {net15} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 3 {Incorrect Instances}
+dv_discrep_line {} -ldev {X0/M2} {} -lloc {(2.770,4.055)} {  MP(PCH)                               } -sdev {XI1/MM2} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {C} {                                                      } -sport {g} {: } -snet {C} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {2} {                                                      } -sport {s} {: } -snet {net15} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 4 {Incorrect Instances}
+dv_discrep_line {} -ldev {X1/M3} {} -lloc {(4.155,4.055)} {  MP(PCH)                               } -sdev {XI0/MM3} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {B} {                                                      } -sport {g} {: } -snet {B} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {4} {                                                      } -sport {s} {: } -snet {net16} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 5 {Incorrect Instances}
+dv_discrep_line {} -ldev {X1/M2} {} -lloc {(3.895,4.055)} {  MP(PCH)                               } -sdev {XI0/MM2} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {A} {                                                      } -sport {g} {: } -snet {A} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {4} {                                                      } -sport {s} {: } -snet {net16} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 6 {Incorrect Instances}
+dv_discrep_line {} -ldev {X2/M3} {} -lloc {(5.280,4.055)} {  MP(PCH)                               } -sdev {XI2/MM3} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {2} {                                                      } -sport {g} {: } -snet {net15} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {F} {                                                      } -sport {s} {: } -snet {F} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 7 {Incorrect Instances}
+dv_discrep_line {} -ldev {X2/M2} {} -lloc {(5.020,4.055)} {  MP(PCH)                               } -sdev {XI2/MM2} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {4} {                                                      } -sport {g} {: } -snet {net16} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {F} {                                                      } -sport {s} {: } -snet {F} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {9} {                                                      ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_end

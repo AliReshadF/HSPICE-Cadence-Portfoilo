@@ -1,0 +1,9 @@
+# Automagically generated file: Please do not edit!
+lvs_LvsOutFile RUNDIR /home/work/Desktop/env65/Calibre/RUN
+lvs_LvsfVersion 2
+lvs_LvsInputSummary {0 0 0}
+lvs_LvsComparisonSummary {5 0 2 0}
+lvs_LvsOutFile LVS_REPORT Nand_Gate.lvs.report
+lvs_LvsOutFile SOURCE_NETLIST /home/work/Desktop/env65/Calibre/RUN/Nand_Gate.src.net
+lvs_LvsOutFile RULES_FILE /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+lvs_LvsRunTimes 1767399583 1767399583

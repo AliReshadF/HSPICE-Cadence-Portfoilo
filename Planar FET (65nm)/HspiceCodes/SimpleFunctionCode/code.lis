@@ -1,0 +1,245 @@
+ ****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: code.sp                                                           
+  Command line options: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\hspice.com -i code.sp -o C:\Users\Ali Reshad\Desktop\AccademicFiles\VLSI\HW\HW07\HspiceCodes\SimpleFunctionCode\code.lis
+  lic:  
+  lic: FLEXlm: v11.2.1 
+  lic: USER:   Ali Reshad           HOSTNAME: AliReshad 
+  lic: HOSTID: "00155dd3aaca"       PID:      9780 
+  lic: Using FLEXlm license file: 
+  lic: 27000@AliReshad 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad 
+  lic:   
+1****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+ ******  
+ hw 03 soal01
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+        1 xnand_gate1.                    nand               1.00 
+        2 xnand_gate2.                    nand               1.00 
+        3 xnand_gate3.                    nand               1.00 
+  **info** (code.sp:26) DC voltage reset to initial transient source value in source 0:vina. new dc=0.0000D+00
+  **warning** More warning messages are suppressed. Set option WARNLIMIT to increase the limit.
+  
+      
+ **info** set option symb=1 internally to help for convergence.
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 3         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=C:\Users\Ali Reshad\Desktop\AccademicFiles\VLSI\HW\HW07\HspiceCodes\SimpleFunctionCode\code.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+ ******  
+ hw 03 soal01
+
+ ****** operating point information tnom=  25.000 temp=  25.000 ******
+ ****** operating point status is all       simulation time is     0.     
+    node    =voltage      node    =voltage      node    =voltage
+
+ +0:a       =   0.      0:b       =   0.      0:c       =   0.     
+ +0:f       = 229.0704n 0:output1 =   1.2000  0:output2 =   1.2000 
+ +0:vdd     =   1.2000  1:vx      =  73.0262m 2:vx      =  73.0262m
+ +3:vx      = 119.0685n
+
+
+ **** voltage sources
+
+ subckt                                              
+ element  0:vdd      0:vina     0:vinb     0:vinc    
+  volts      1.2000     0.         0.         0.     
+  current  -74.4694p  711.0286f    1.2848p  573.8165f
+  power     89.3633p    0.         0.         0.     
+
+     total voltage source power dissipation=   89.3633p       watts
+
+
+
+
+ **** mosfets
+
+
+ subckt   xnand_gate xnand_gate xnand_gate xnand_gate xnand_gate xnand_gate
+ element  1:mq1      1:mq2      1:mq3      1:mq4      2:mq1      2:mq2     
+ model    0:nch.25   0:nch.25   0:pch.25   0:pch.25   0:nch.25   0:nch.25  
+ region       Cutoff     Cutoff     Linear     Linear     Cutoff     Cutoff
+  id         4.5152p    4.3685p   -5.5089p   -5.5089p    4.5152p    4.3685p
+  ibs      -73.0279f -1.111e-21  2.007e-21  2.007e-21  -73.0279f -1.111e-21
+  ibd       -1.2036p  -73.0279f  2.504e-20  2.504e-20   -1.2036p  -73.0279f
+  vgs      -73.0262m    0.        -1.2000    -1.2000   -73.0262m    0.     
+  vds        1.1270    73.0262m  -22.6840n  -22.6840n    1.1270    73.0262m
+  vbs      -73.0262m    0.         0.         0.       -73.0262m    0.     
+  vth      528.9579m  572.9505m -564.0188m -564.0188m  528.9579m  572.9505m
+  vdsat     53.7618m   54.5016m -393.4715m -393.4715m   53.7618m   54.5016m
+  vod     -601.9841m -572.9505m -635.9812m -635.9812m -601.9841m -572.9505m
+  beta       1.2414m    1.2267m  515.3417u  515.3417u    1.2414m    1.2267m
+  gam eff  319.9400m  319.9400m  237.5200m  237.5200m  319.9400m  319.9400m
+  gm       128.8332p  124.0919p    6.4994p    6.4994p  128.8332p  124.0919p
+  gds        7.8771p   20.7691p  283.0839u  283.0839u    7.8771p   20.7691p
+  gmb       13.6448p   17.5866p    1.4538p    1.4538p   13.6448p   17.5866p
+  cdtot    158.3347a  187.7621a  520.2680a  520.2680a  158.3347a  187.7621a
+  cgtot    137.2668a  138.6963a  257.5120a  257.5120a  137.2668a  138.6963a
+  cstot    188.0805a  191.9028a  382.2249a  382.2249a  188.0805a  191.9028a
+  cbtot    266.0438a  297.7510a  270.2842a  270.2842a  266.0438a  297.7510a
+  cgs       55.1961a   55.4174a  137.4812a  137.4812a   55.1961a   55.4174a
+  cgd       53.6211a   54.8504a  122.6559a  122.6559a   53.6211a   54.8504a
+
+
+
+ subckt   xnand_gate xnand_gate xnand_gate xnand_gate xnand_gate xnand_gate
+ element  2:mq3      2:mq4      3:mq1      3:mq2      3:mq3      3:mq4     
+ model    0:pch.25   0:pch.25   0:nch.25   0:nch.25   0:pch.25   0:pch.25  
+ region       Linear     Linear     Linear     Linear     Cutoff     Cutoff
+  id        -5.5089p   -5.5089p   53.7878p   58.2212p  -24.4117p  -24.4117p
+  ibs      2.007e-21  2.007e-21 -1.333e-19 -1.537e-20  8.453e-21  8.453e-21
+  ibd      2.504e-20  2.504e-20 -2.160e-19 -1.048e-19    1.2236p    1.2236p
+  vgs       -1.2000    -1.2000     1.2000     1.2000   -22.6841n  -22.6840n
+  vds      -22.6841n  -22.6841n  110.0018n  119.0685n   -1.2000    -1.2000 
+  vbs        0.         0.      -119.0685n    0.         0.         0.     
+  vth     -564.0188m -564.0188m  576.7471m  576.7471m -503.4194m -503.4194m
+  vdsat   -393.4715m -393.4715m  324.2689m  324.2689m  -40.4104m  -40.4104m
+  vod     -635.9812m -635.9812m  623.2528m  623.2529m  503.4194m  503.4194m
+  beta     515.3417u  515.3417u    1.0988m    1.0988m  724.9683u  724.9683u
+  gam eff  237.5200m  237.5200m  319.9400m  319.9400m  237.5200m  237.5200m
+  gm         6.4994p    6.4994p   74.3747p   80.5049p  637.0260p  637.0260p
+  gds      283.0839u  283.0839u  650.8733u  650.8734u   43.7491p   43.7491p
+  gmb        1.4538p    1.4538p   12.6512p   13.6939p   78.5771p   78.5771p
+  cdtot    520.2680a  520.2680a  436.4312a  436.4312a  133.9679a  133.9679a
+  cgtot    257.5120a  257.5120a  260.5396a  260.5396a  137.3956a  137.3956a
+  cstot    382.2249a  382.2249a  362.2008a  362.2008a  183.4511a  183.4511a
+  cbtot    270.2842a  270.2842a  296.0358a  296.0358a  232.0706a  232.0706a
+  cgs      137.4812a  137.4812a  131.5250a  131.5250a   57.7773a   57.7773a
+  cgd      122.6559a  122.6559a  123.4207a  123.4207a   53.6042a   53.6042a
+
+
+
+ ******
+ hw 03 soal01
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ av_power= 759.5045n  from=   0.             to= 100.0000n
+ tphl_1=  24.1794p  targ=  13.0192n   trig=  12.9950n
+ tphl_2=  27.3912p  targ=  17.0224n   trig=  16.9950n
+ tphl_3=  18.0865p  targ=  19.0131n   trig=  18.9950n
+ tphl_4=  15.2340p  targ=  21.0102n   trig=  20.9950n
+ tphl_5=  21.0292p  targ=  23.0160n   trig=  22.9950n
+ tphl_6=  24.9227p  targ=  35.0199n   trig=  34.9950n
+ tphl_7=  20.3989p  targ=  42.0154n   trig=  41.9950n
+ tphl_8=  25.1393p  targ=  44.0201n   trig=  43.9950n
+ tphl_9=  24.0709p  targ=  49.0191n   trig=  48.9950n
+ tphl_10=  18.6215p  targ=  51.0136n   trig=  50.9950n
+ tphl_11=  23.9263p  targ=  57.0189n   trig=  56.9950n
+ tphl_12=  15.2734p  targ=  60.0103n   trig=  59.9950n
+ tphl_13=  25.1639p  targ=  62.0202n   trig=  61.9950n
+ tphl_14=  25.4555p  targ=  65.0205n   trig=  64.9950n
+ tphl_15=  25.4264p  targ=  67.0204n   trig=  66.9950n
+ tphl_16=  17.1800p  targ=  69.0122n   trig=  68.9950n
+ tplh_1=  23.7961p  targ=   8.0188n   trig=   7.9950n
+ tplh_2=  28.8173p  targ=  15.0238n   trig=  14.9950n
+ tplh_3=  27.6537p  targ=  18.0227n   trig=  17.9950n
+ tplh_4=  23.5489p  targ=  20.0185n   trig=  19.9950n
+ tplh_5=  21.1198p  targ=  22.0161n   trig=  21.9950n
+ tplh_6=  24.8571p  targ=  31.0199n   trig=  30.9950n
+ tplh_7=  20.5807p  targ=  39.0156n   trig=  38.9950n
+ tplh_8=  19.1054p  targ=  43.0141n   trig=  42.9950n
+ tplh_9=  23.8855p  targ=  48.0189n   trig=  47.9950n
+ tplh_10=  24.5773p  targ=  50.0196n   trig=  49.9950n
+ tplh_11=  28.9346p  targ=  56.0239n   trig=  55.9950n
+ tplh_12=  25.2844p  targ=  59.0203n   trig=  58.9950n
+ tplh_13=  19.4946p  targ=  61.0145n   trig=  60.9950n
+ tplh_14=  19.0727p  targ=  64.0141n   trig=  63.9950n
+ tplh_15=  19.6700p  targ=  66.0147n   trig=  65.9950n
+ tplh_16=  19.6760p  targ=  68.0147n   trig=  67.9950n
+ tpd=  28.9346p
+ pdp=  21.9759a
+ stpow01=  59.7542n  from=   0.             to=   7.9000n
+ stpow02= 432.4842n  from=   8.1000n     to=  12.9000n
+ stpow03=  12.0386n  from=  13.1000n     to=  14.9000n
+ stpow04=   9.8471n  from=  15.1000n     to=  16.9000n
+ stpow05=  14.8122n  from=  17.1000n     to=  17.9000n
+ stpow06=  17.8687n  from=  18.1000n     to=  18.9000n
+ stpow07=  57.9827n  from=  19.1000n     to=  19.9000n
+ stpow08=  15.5362n  from=  20.1000n     to=  20.9000n
+ stpow09=  48.9202n  from=  21.1000n     to=  21.9000n
+ stpow10=  33.9708n  from=  22.1000n     to=  22.9000n
+ stpow11= 189.6422n  from=  23.1000n     to=  30.9000n
+ stpow12= 206.7124n  from=  31.1000n     to=  34.9000n
+ stpow13=  19.7594n  from=  35.1000n     to=  38.9000n
+ stpow14=   1.1101u  from=  39.1000n     to=  41.9000n
+ stpow15=   5.1648n  from=  42.1000n     to=  42.9000n
+ stpow16=  29.3916n  from=  43.1000n     to=  43.9000n
+ stpow17= 113.6867n  from=  44.1000n     to=  47.9000n
+ stpow18=  14.8824n  from=  48.1000n     to=  48.9000n
+ stpow19=  20.2889n  from=  49.1000n     to=  49.9000n
+ stpow20=  16.5529n  from=  50.1000n     to=  50.9000n
+ stpow21= 136.3781n  from=  51.1000n     to=  55.9000n
+ stpow22=  17.7212n  from=  56.1000n     to=  56.9000n
+ stpow23=  10.8591n  from=  57.1000n     to=  58.9000n
+ stpow24=  16.0250n  from=  59.1000n     to=  59.9000n
+ stpow25=  48.5968n  from=  60.1000n     to=  60.9000n
+ stpow26=  35.8069n  from=  61.1000n     to=  61.9000n
+ stpow27=  11.8348n  from=  62.1000n     to=  63.9000n
+ stpow28=  30.6741n  from=  64.1000n     to=  64.9000n
+ stpow29=  20.7450n  from=  65.1000n     to=  65.9000n
+ stpow30=  33.4520n  from=  66.1000n     to=  66.9000n
+ stpow31=  20.6025n  from=  67.1000n     to=  67.9000n
+ stpow32=   1.4575u  from=  68.1000n     to=  69.9000n
+ stpow33=   4.9838n  from=  70.1000n     to= 100.0000n
+ static_power= 129.5324n
+
+          ***** job concluded
+ ******  
+ hw 03 soal01
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    12
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =      35 # elements   =      16
+  # resistors   =       0 # capacitors =       0 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       4
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      12 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.00           1           9
+  transient          0.13       20001        3757        1363 rev=        48
+  readin             0.09
+  errchk             0.00
+  setup              0.01
+  output             0.00
+
+
+           peak memory used         79.58 megabytes
+           total cpu time            0.24 seconds
+           total elapsed time        0.39 seconds
+           job started at     22:56:58 01/03/2026
+           job ended   at     22:56:59 01/03/2026
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.15(s)

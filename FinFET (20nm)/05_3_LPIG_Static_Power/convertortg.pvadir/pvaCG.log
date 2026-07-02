@@ -1,0 +1,34 @@
+Args: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\\pva.exe convertortg.va -o convertortg
+
+Begin of pVA compiling on Thu May 14 20:24:43 2026	
+
+Parsing 'convertortg.va'
+
+End of pVA compiling on Thu May 14 20:24:43 2026	
+
+
+End of build pVA DB on Thu May 14 20:24:43 2026	
+
+*pvaI* Module (NFinFETIGtg_module): 3 unexpanded port, 0 init, 2 behav, 2 contrib, 196/0 expr(s)
+*pvaI*        No DIS, 0/0 afCount, 1 MT, sys, IO(0/0/0/0)
+*pvaI*        0 const-G and 0 const-C, No switchBranch, 22 bypassOpt, 0 bus2scalar
+*pvaI*        Port direction output of 'G' is coerced to inout (convertortg.va:6)
+*pvaI*        generated 2 flow node(s) during compilation.
+*pvaI* Module (PFinFETIGtg_module): 3 unexpanded port, 0 init, 2 behav, 2 contrib, 258/0 expr(s)
+*pvaI*        No DIS, 0/0 afCount, 1 MT, sys, IO(0/0/0/0)
+*pvaI*        0 const-G and 0 const-C, No switchBranch, 22 bypassOpt, 0 bus2scalar
+*pvaI*        Port direction output of 'G' is coerced to inout (convertortg.va:38)
+*pvaI*        generated 2 flow node(s) during compilation.
+
+End of pVA genC on Thu May 14 20:24:44 2026	
+
+*pvaI* #### Total 3351 line-size(s), 454/0 expr(s), 4 contr(s), 0 init(s), 4 behav(s), 6 port(s)
+
+Generating convertortg.pvadir\pvaRTL_win64.dll
+
+
+End of submitting pVA convertortg.pvadir\pvaRTL.bat on Thu May 14 20:24:44 2026	
+
+
+End of pVA elaboration on Thu May 14 20:24:44 2026	
+

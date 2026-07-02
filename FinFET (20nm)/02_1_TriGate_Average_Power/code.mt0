@@ -1,0 +1,10 @@
+$DATA1 SOURCE='HSPICE' VERSION='L-2016.06-SP1 win64' PARAM_COUNT=0
+.TITLE 'finfet'
+ av_power         tplh_1           tplh_2           tplh_3          
+ tplh_4           tphl_1           tphl_2           tphl_3          
+ tphl_4           tpd              pdp              temper          
+ alter#          
+ -1.058e-009       1.033e-011       1.066e-011       9.930e-012     
+  1.032e-011       9.030e-012       9.170e-012       9.409e-012     
+  8.769e-012       1.066e-011      -1.128e-020        25.0000       
+1               

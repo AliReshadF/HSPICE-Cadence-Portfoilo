@@ -1,0 +1,226 @@
+ ****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: code.sp                                                           
+  Command line options: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\hspice.com -i code.sp -o C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW05\Codes\03\code.lis
+  lic:  
+  lic: FLEXlm: v11.2.1 
+  lic: USER:   Ali Reshad           HOSTNAME: AliReshad 
+  lic: HOSTID: "00155dfd7c00"       PID:      18824 
+  lic: Using FLEXlm license file: 
+  lic: 27000@AliReshad 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad 
+  lic:   
+  **warning** (code.sp:18) Global net name, "gnd", in subckt pin list. The pin will be connected to the local net. Recommend to not use global net names in subckt pin lists.
+1****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+ ******  
+ hw05 q1 90nm nmos
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+        1 xinverter1.                     first_inverter     1.00 
+        2 xinverter2.                     last_inverter      1.00 
+        3 xinverter3.                     second_inveter     1.00 
+        4 xinverter4.                     third_inveter      1.00 
+        5 xinverter5.                     repeater_inveter   1.00 
+        6 xinverter6.                     repeater_inveter   1.00 
+        7 xinverter7.                     repeater_inveter   1.00 
+        8 xinverter8.                     repeater_inveter   1.00 
+        9 xinverter9.                     repeater_inveter   1.00 
+  **info** (code.sp:78) DC voltage reset to initial transient source value in source 0:vinput. new dc=0.0000D+00
+  
+      
+ **info** set option symb=1 internally to help for convergence.
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 3         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW05\Codes\03\code.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+ ******  
+ hw05 q1 90nm nmos
+
+ ****** operating point information tnom=  25.000 temp=  25.000 ******
+ ****** operating point status is all       simulation time is     0.     
+    node    =voltage      node    =voltage      node    =voltage
+
+ +0:input   =   0.      0:output  =   1.2000  0:v10     =  12.2917u
+ +0:v11     =  17.9872u 0:v12     =   1.2000  0:v13     =   1.2000 
+ +0:v14     =  11.3706u 0:v15     =  13.2677u 0:v2      =   1.2000 
+ +0:v3      =  13.2956u 0:v4      =   1.2000  0:v5      =   1.2000 
+ +0:v6      =  12.2924u 0:v7      =  17.9878u 0:v8      =   1.2000 
+ +0:v9      =   1.2000  0:vdd     =   1.2000 
+
+
+ **** voltage sources
+
+ subckt                        
+ element  0:vdd      0:vinput  
+  volts      1.2000     0.     
+  current   -1.8716u    2.2847n
+  power      2.2459u    0.     
+
+     total voltage source power dissipation=    2.2459u       watts
+
+
+
+ **** resistors
+
+ subckt                                                                    
+ element  0:rwire1   0:rwire2   0:rwire3   0:rwire4   0:rwire5   0:rwire6  
+  r value  133.3300   133.3300   133.3300   133.3300   133.3300   133.3300 
+  v drop     6.6301u   -5.6954u    6.6301u   -5.6954u    6.6301u   -1.8970u
+  current   49.7268n  -42.7169n   49.7273n  -42.7169n   49.7273n  -14.2282n
+  power    329.6922f  243.2922f  329.6984f  243.2922f  329.6986f   26.9916f
+
+
+
+ **** mosfets
+
+
+ subckt   xinverter1 xinverter1 xinverter2 xinverter2 xinverter3 xinverter3
+ element  1:mq1      1:mq2      2:mq1      2:mq2      3:mq1      3:mq2     
+ model    0:nmos.12  0:pmos.10  0:nmos.8   0:pmos.10  0:nmos.8   0:pmos.10 
+ region       Cutoff     Linear     Cutoff     Linear     Linear     Cutoff
+  id         8.6511n  -17.1575n   71.1039n  -78.9857n   59.4972n  -39.0824n
+  ibs        0.         0.         0.         0.         0.         0.     
+  ibd       -1.2000p   13.8427a   -1.2000p    9.8953a  -13.3034a    1.2000p
+  vgs        0.        -1.2000    13.2677u   -1.2000     1.2000   -13.8399u
+  vds        1.2000   -13.8399u    1.2000    -9.8835u   13.2956u   -1.2000 
+  vbs        0.         0.         0.         0.         0.         0.     
+  vth      321.2486m -320.3172m  316.0904m -334.0144m  395.5779m -268.6088m
+  vdsat     41.2901m -632.9083m   40.8768m -621.0854m  397.4311m  -44.2925m
+  vod     -321.2486m -879.6828m -316.0772m -865.9723m  804.4083m  268.5950m
+  beta       4.9712m    1.9605m   34.0091m   13.0690m    9.8848m    8.4353m
+  gam eff  349.0000m  162.3000m  328.2383m  162.3000m  338.7455m  162.3000m
+  gm       242.8993n    9.0931n    1.9922u   38.6231n   25.7576n  995.5875n
+  gds       13.3616n    1.2397m  116.8486n    7.9916m    4.4749m   67.0611n
+  gmb       31.5216n    3.2430n  250.0441n   14.1495n    6.6510n  124.9723n
+  cdtot    430.8874a    3.3650f    2.4779f   19.9304f    3.5771f    2.3864f
+  cgtot    433.6657a    1.7693f    2.5508f   10.5577f    1.9798f    2.3764f
+  cstot    569.9663a    2.5665f    3.3007f   15.1912f    2.7755f    3.7898f
+  cbtot    702.9884a    2.0083f    3.9991f   11.7620f    2.0441f    4.1704f
+  cgs      194.2219a  957.9720a    1.1501f    5.7175f    1.0634f    1.2948f
+  cgd      171.4912a  876.6062a    1.0148f    5.2191f  905.3517a  893.8870a
+
+
+
+ subckt   xinverter4 xinverter4 xinverter5 xinverter5 xinverter6 xinverter6
+ element  4:mq1      4:mq2      5:mq1      5:mq2      6:mq1      6:mq2     
+ model    0:nmos.8   0:pmos.5   0:nmos.4   0:pmos.5   0:nmos.4   0:pmos.5  
+ region       Cutoff     Linear     Linear     Cutoff     Cutoff     Linear
+  id        82.1258n -140.7918n  380.1926n -307.8922n  236.2454n -309.6332n
+  ibs        0.         0.         0.         0.         0.         0.     
+  ibd       -1.2000p   15.5490a  -12.3414a    1.2001p   -1.2001p   12.9501a
+  vgs       13.2956u   -1.2000     1.2000   -22.1580u   17.9878u   -1.2000 
+  vds        1.2000   -15.5279u   12.2924u   -1.2000     1.2000   -12.9040u
+  vbs        0.         0.         0.         0.         0.         0.     
+  vth      315.6982m -334.2916m  391.0060m -271.9350m  313.9886m -334.3645m
+  vdsat     40.8702m -620.8848m  400.5404m  -44.2574m   40.8412m -620.8320m
+  vod     -315.6849m -865.6951m  808.9718m  271.9129m -313.9706m -865.6175m
+  beta      38.6408m   14.8367m   68.0486m   61.2954m  103.4257m   39.2716m
+  gam eff  327.2937m  162.3000m  323.1000m  162.3000m  323.1000m  162.3000m
+  gm         2.3003u   68.7555n  153.2418n    7.8003u    6.6074u  151.2243n
+  gds      135.1544n    9.0669m   30.9286m  531.8974n  391.2355n   23.9950m
+  gmb      288.2946n   25.1979n   40.1683n  973.8657n  822.8984n   55.4667n
+  cdtot      2.8054f   22.5809f   24.5048f   16.3553f    7.3907f   59.7019f
+  cgtot      2.8891f   11.9638f   13.6293f   16.4165f    7.6255f   31.6495f
+  cstot      3.7377f   17.2111f   19.0068f   26.0436f    9.8551f   45.4958f
+  cbtot      4.5260f   13.3226f   13.8556f   28.5521f   11.9030f   35.1713f
+  cgs        1.3030f    6.4791f    7.3592f    8.9402f    3.4447f   17.1414f
+  cgd        1.1498f    5.9140f    6.2196f    6.1751f    3.0389f   15.6450f
+
+
+
+ subckt   xinverter7 xinverter7 xinverter8 xinverter8 xinverter9 xinverter9
+ element  7:mq1      7:mq2      8:mq1      8:mq2      9:mq1      9:mq2     
+ model    0:nmos.4   0:pmos.5   0:nmos.4   0:pmos.5   0:nmos.4   0:pmos.5  
+ region       Linear     Cutoff     Cutoff     Linear     Linear     Cutoff
+  id       380.1724n -307.8718n  236.2454n -309.6332n  351.6842n -307.8723n
+  ibs        0.         0.         0.         0.         0.         0.     
+  ibd      -12.3407a    1.2001p   -1.2001p   12.9501a  -11.4159a    1.2001p
+  vgs        1.2000   -19.5341u   17.9872u   -1.2000     1.2000   -19.5341u
+  vds       12.2917u   -1.2000     1.2000   -12.9040u   11.3706u   -1.2000 
+  vbs        0.         0.         0.         0.         0.         0.     
+  vth      391.0060m -271.9350m  313.9886m -334.3645m  391.0061m -271.9350m
+  vdsat    400.5414m  -44.2574m   40.8412m -620.8320m  400.5414m  -44.2574m
+  vod      808.9744m  271.9155m -313.9706m -865.6175m  808.9743m  271.9155m
+  beta      68.0485m   61.2954m  103.4257m   39.2716m   68.0484m   61.2954m
+  gam eff  323.1000m  162.3000m  323.1000m  162.3000m  323.1000m  162.3000m
+  gm       153.2325n    7.7998u    6.6074u  151.2243n  141.7496n    7.7998u
+  gds       30.9286m  531.8625n  391.2355n   23.9950m   30.9287m  531.8632n
+  gmb       40.1660n  973.8029n  822.8984n   55.4667n   37.1562n  973.8043n
+  cdtot     24.5048f   16.3553f    7.3907f   59.7019f   24.5048f   16.3553f
+  cgtot     13.6293f   16.4165f    7.6255f   31.6495f   13.6293f   16.4165f
+  cstot     19.0068f   26.0436f    9.8551f   45.4958f   19.0068f   26.0436f
+  cbtot     13.8556f   28.5521f   11.9030f   35.1713f   13.8556f   28.5521f
+  cgs        7.3592f    8.9402f    3.4447f   17.1414f    7.3592f    8.9402f
+  cgd        6.2196f    6.1751f    3.0389f   15.6450f    6.2196f    6.1751f
+
+
+
+ ******
+ hw05 q1 90nm nmos
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ tplh= 182.6357p  targ=   2.1976n   trig=   2.0150n
+ tphl= 186.6316p  targ= 193.6316p   trig=   7.0000p
+ tpd= 184.6336p
+ av_power= 372.7988u  from=   0.             to=  30.0000n
+ pdp=  68.8312f
+
+          ***** job concluded
+ ******  
+ hw05 q1 90nm nmos
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    12
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =      18 # elements   =      38
+  # resistors   =       6 # capacitors =      12 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       2
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      18 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.01           1           3
+  transient          0.05       30001        1724         616 rev=        13
+  readin             0.04
+  errchk             0.00
+  setup              0.00
+  output             0.00
+
+
+           peak memory used         55.50 megabytes
+           total cpu time            0.09 seconds
+           total elapsed time        0.13 seconds
+           job started at     22:16:22 06/26/2026
+           job ended   at     22:16:22 06/26/2026
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.04(s)

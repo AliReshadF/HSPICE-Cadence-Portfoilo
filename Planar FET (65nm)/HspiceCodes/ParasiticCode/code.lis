@@ -1,0 +1,178 @@
+ ****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: code.sp                                                           
+  Command line options: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\hspice.com -i code.sp -o C:\Users\Ali Reshad\Desktop\AccademicFiles\VLSI\HW\HW07\HspiceCodes\ParasiticCode\code.lis
+  lic:  
+  lic: FLEXlm: v11.2.1 
+  lic: USER:   Ali Reshad           HOSTNAME: AliReshad 
+  lic: HOSTID: "00155dd3aaca"       PID:      7356 
+  lic: Using FLEXlm license file: 
+  lic: 27000@AliReshad 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad 
+  lic:   
+1****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+ ******  
+ hw 03 soal01
+
+ ****** circuit name directory
+ circuit number to circuit name directory
+   number circuitname                     definition         multiplier
+        0 main circuit
+  **info** (code.sp:30) DC voltage reset to initial transient source value in source 0:vinput1. new dc=0.0000D+00
+  
+
+ **warning** associated with encrypted blocks were suppressed due to encrypted content
+             
+ Warning:'No DC path nodes' occurs 1 times
+ No DC path from the following nodes,connected with gdcpath:
+      
+             
+ Warning:'Floating bulk' occurs 1 times
+ Summary of floating bulk:
+ -----------------------
+ |Node      |Device    |
+ |----------+----------|
+ |13        |m2        |
+ -----------------------
+              
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 3         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=C:\Users\Ali Reshad\Desktop\AccademicFiles\VLSI\HW\HW07\HspiceCodes\ParasiticCode\code.pa0
+
+ **info** dc convergence successful at Newton-Raphson method 
+ ******  
+ hw 03 soal01
+
+ ****** operating point information tnom=  25.000 temp=  25.000 ******
+ ****** operating point status is all       simulation time is     0.     
+    node    =voltage      node    =voltage      node    =voltage
+
+ +0:13      =   1.2000  0:a       =   0.      0:b       =   0.     
+ +0:n_11_m0_=  72.9678m 0:n_11_m1_=  72.9678m 0:n_a_m0_g=  79.7323p
+ +0:n_a_m2_g=  96.7534p 0:n_b_m1_g=  52.4275p 0:n_b_m3_g= 130.3416p
+ +0:n_gnd_m0=  12.9199p 0:n_gnd_m1=  70.0377p 0:n_output=   1.2000 
+ +0:n_output=   1.2000  0:n_output=   1.2000  0:n_vdd_m2=   1.2000 
+ +0:n_vdd_m3=   1.2000  0:vdd     =   1.2000 
+
+
+ **** voltage sources
+
+ subckt                                   
+ element  0:vdd      0:vinput1  0:vinput2 
+  volts      1.2000     0.         0.     
+  current   -4.6452p  682.8647f  545.6526f
+  power      5.5742p    0.         0.     
+
+     total voltage source power dissipation=    5.5742p       watts
+
+
+
+
+ **** mosfets
+
+
+ subckt                                              
+ element  0:m0       0:m1       0:m2       0:m3      
+ model    0:nch.25   0:nch.25   0:pch.25   0:pch.25  
+ region       Cutoff     Cutoff     Linear     Linear
+  id        -2.2055p   -2.0590p   -2.0529p    2.0529p
+  ibs       -1.2036p  -72.9694f -3.022e-19 -2.926e-19
+  ibd      -72.9694f -5.965e-22 -2.926e-19 -3.022e-19
+  vgs       -1.2000   -72.9678m   -1.2000    -1.2000 
+  vds       -1.1270   -72.9678m   -9.3589n    9.3589n
+  vbs       -1.2000   -72.9678m -256.0870n -246.7281n
+  vth      553.2102m  598.7011m -594.7759m -594.7759m
+  vdsat     54.7069m   55.7207m -376.3171m -376.3171m
+  vod     -626.1780m -598.7011m -605.2241m -605.2241m
+  beta       1.2011m    1.1809m  485.8708u  485.8708u
+  gam eff  319.9400m  319.9400m  237.5200m  237.5200m
+  gm        62.9406p   58.5028p    2.6099p    2.6099p
+  gds        3.7296p    9.7627p  252.3220u  252.3220u
+  gmb        7.5657p    9.3237p  719.7310f  719.7324f
+  cdtot    138.0092a  206.0343a  497.5593a  400.3712a
+  cgtot    137.6675a  139.1856a  257.1811a  257.1811a
+  cstot    169.7526a  137.7388a  400.3712a  497.5593a
+  cbtot    227.8855a  262.4737a  252.9348a  252.9348a
+  cgs       53.6233a   54.8504a  141.6736a  122.1884a
+  cgd       55.1557a   55.3749a  122.1884a  141.6736a
+
+
+
+ ******
+ hw 03 soal01
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ av_power=  64.6685n  from=   0.             to= 100.0000n
+ tphl_1=  13.8909p  targ=  10.0089n   trig=   9.9950n
+ tphl_2=  12.2278p  targ=  45.0072n   trig=  44.9950n
+ tphl_3=  10.7262p  targ=  70.0057n   trig=  69.9950n
+ tplh_1=   7.1493p  targ=  20.0021n   trig=  19.9950n
+ tplh_2=  10.3144p  targ=  50.0053n   trig=  49.9950n
+ tplh_3=  12.3422p  targ=  75.0073n   trig=  74.9950n
+ tpd=  13.8909p
+ pdp= 8.9830e-019
+ stpow01=   5.5795p  from=   0.             to=   9.9900n
+ stpow02=   9.4200n  from=  10.0100n     to=  19.9900n
+ stpow03=  13.3082n  from=  20.0100n     to=  44.9900n
+ stpow04=  10.8451n  from=  45.0100n     to=  49.9900n
+ stpow05=  15.1993n  from=  50.0100n     to=  69.9900n
+ stpow06=   6.7342n  from=  70.0100n     to=  74.9900n
+ stpow07=  23.2752n  from=  75.0100n     to=  79.9900n
+ stpow08=  25.8212p  from=  80.0100n     to= 100.0000n
+ static_power=   9.8517n
+
+          ***** job concluded
+ ******  
+ hw 03 soal01
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    12
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =      70 # elements   =     172
+  # resistors   =      55 # capacitors =     110 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       0
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       3
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =       4 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       0
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.00           1          12
+  transient          0.03       20001         771         284 rev=        15
+  readin             0.08
+  errchk             0.01
+  setup              0.00
+  output             0.00
+
+
+           peak memory used         79.60 megabytes
+           total cpu time            0.12 seconds
+           total elapsed time        0.39 seconds
+           job started at     20:33:19 01/03/2026
+           job ended   at     20:33:19 01/03/2026
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.26(s)

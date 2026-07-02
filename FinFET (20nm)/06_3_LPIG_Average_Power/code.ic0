@@ -1,0 +1,23 @@
+* "simulator" "HSPICE" 
+* "version" "L-2016.06-SP1 win64"
+* "format" "HSP"
+* "rundate" "22:37:21 05/14/2026 "
+* "netlist" "code.sp "
+* "runtitle" "finfet"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ a =   0.            
++ anot =   0.9000        
++ b =   0.            
++ bnot =   0.9000        
++ high =   1.1000        
++ loww =  -0.2000        
++ out = 2.236e-06       
++ vaa = 1.122e-06       
++ vbb =   0.9000        
++ vdd =   0.9000        
+***   END: Saved Operating Point ***                     

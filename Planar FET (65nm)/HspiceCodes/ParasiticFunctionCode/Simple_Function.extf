@@ -1,0 +1,10 @@
+# Automagically generated file: Please do not edit!
+lvs_ExtfVersion 3
+lvs_ExtRunTimes 1767464572 1767464575
+lvs_ExtOutFile RUNDIR /home/work/Desktop/env65/Calibre/RUN
+lvs_ExtOutFile RULES_FILE /home/work/Desktop/env65/Calibre/RUN/_calibre.rcx_
+lvs_ExtInfoExtSummary {0 0 0 0 0 0 0 0 0 0 0}
+lvs_ExtInfoDfmSummary {0}
+lvs_ExtOutFile LAYOUT_NETLIST svdb/Simple_Function.sp
+lvs_ExtOutFile EXTRACTION_REPORT Simple_Function.lvs.report.ext
+lvs_ExtOutFile LAYOUT_PDSP {  svdb/Simple_Function.pdsp }

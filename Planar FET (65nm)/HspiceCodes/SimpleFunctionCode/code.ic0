@@ -1,0 +1,23 @@
+* "simulator" "HSPICE" 
+* "version" "L-2016.06-SP1 win64"
+* "format" "HSP"
+* "rundate" "22:56:58 01/03/2026 "
+* "netlist" "code.sp "
+* "runtitle" "hw 03 soal01"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ a =   0.            
++ b =   0.            
++ c =   0.            
++ f = 229.0704n       
++ output1 =   1.2000        
++ output2 =   1.2000        
++ vdd =   1.2000        
++ xnand_gate1.vx =  73.0262m       
++ xnand_gate2.vx =  73.0262m       
++ xnand_gate3.vx = 119.0685n       
+***   END: Saved Operating Point ***                     

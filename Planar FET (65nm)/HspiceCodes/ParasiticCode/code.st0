@@ -1,0 +1,52 @@
+****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******
+ Input File: code.sp
+ lic:
+ lic: FLEXlm: v11.2.1
+ lic: USER:   Ali Reshad           HOSTNAME: AliReshad
+ lic: HOSTID: "00155dd3aaca"       PID:      7356
+ lic: Using FLEXlm license file:
+ lic: 27000@AliReshad
+ lic: Checkout 1 hspice
+ lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019
+ lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad
+ lic:
+ init: begin read circuit files,  cpu clock=  3.38E-01
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\behave\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\AD\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\XILINX\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\TLINE\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\TI\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\SIGNET\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\PCI\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\LIN_TECH\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\PET\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\DI0\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\COMLINE\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\BURR_BRM\
+       option search = C:\synopsys\Hspice_L-2016.06-SP1\parts\BJT\
+       option runlvl
+       option post =     2.00
+ init: end read circuit files,  cpu clock=  3.52E-01 peak memory=        52 mb
+ init: begin check errors,  cpu clock=  3.52E-01
+ init: end check errors,  cpu clock=  3.57E-01 peak memory=        52 mb
+ init: begin setup matrix, pivot=     0 cpu clock=  3.57E-01
+       establish matrix -- done,  cpu clock=  3.57E-01 peak memory=        52 mb
+       re-order matrix -- done,  cpu clock=  3.57E-01 peak memory=        52 mb
+ init: end setup matrix,  cpu clock=  3.60E-01 peak memory=        52 mb
+ dcop: begin dcop,  cpu clock=  3.60E-01
+ dcop: end dcop,  cpu clock=  3.61E-01 peak memory=        52 mb  tot_iter=      12
+ output: C:\Users\Ali Reshad\Desktop\AccademicFiles\VLSI\HW\HW07\HspiceCodes\Par
+ sweep: tran tran0    begin, stop_t=  1.00E-07 #sweeps=**** cpu clock=  3.61E-01
+ tran: time= 1.0002E-08 tot_iter=      38 conv_iter=      15 cpu clock= 3.63E-01
+ tran: time= 2.0008E-08 tot_iter=      98 conv_iter=      39 cpu clock= 3.65E-01
+ tran: time= 3.1498E-08 tot_iter=     202 conv_iter=      77 cpu clock= 3.70E-01
+ tran: time= 4.1857E-08 tot_iter=     280 conv_iter=     103 cpu clock= 3.73E-01
+ tran: time= 5.0000E-08 tot_iter=     355 conv_iter=     132 cpu clock= 3.77E-01
+ tran: time= 6.0000E-08 tot_iter=     463 conv_iter=     171 cpu clock= 3.81E-01
+ tran: time= 7.0000E-08 tot_iter=     587 conv_iter=     214 cpu clock= 3.85E-01
+ tran: time= 8.0008E-08 tot_iter=     725 conv_iter=     263 cpu clock= 3.89E-01
+ tran: time= 9.2102E-08 tot_iter=     765 conv_iter=     281 cpu clock= 3.89E-01
+ tran: time= 1.0000E-07 tot_iter=     769 conv_iter=     283 cpu clock= 3.89E-01
+ sweep: tran tran0    end,  cpu clock=  3.89E-01 peak memory=        52 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

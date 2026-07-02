@@ -1,0 +1,17 @@
+Args: pva -p hsp -t spi -f C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/03_1_IG_Static_Power/code.pvadir/pvaHDL.lis -o C:/AccademicFiles/AdvancedDigitalElectronic/HWs/HW03/Codes/03_1_IG_Static_Power/code.pvadir
+
+Begin of pVA compiling on Thu May 14 22:12:28 2026	
+
+Parsing 'convertor.va'
+Parsing 'convertortg.va'
+
+End of pVA compiling on Thu May 14 22:12:28 2026	
+
+
+End of build pVA DB on Thu May 14 22:12:28 2026	
+
+
+C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\03_1_IG_Static_Power\code.pvadir\pvaRTL_win64.dll is reused
+
+End of pVA elaboration on Thu May 14 22:12:28 2026	
+

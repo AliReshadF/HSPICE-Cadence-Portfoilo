@@ -1,0 +1,25 @@
+# CALIBRE-LVS DISCREPANCY VIEWER TCL FILE 
+# FILE: svdb/Nand_Gate.dv
+dv_start unmatched                                
+dv_cell {Nand_Gate} {Nand_Gate} unmatched
+dv_obj_count -transformed_nets {6 5} -transformed_inst {1 1} -transformed_port {5 5}
+dv_discrep 1 {Incorrect Nets} -inst_count { 0 0}
+dv_discrep_line {Net } -lnet {13} {                                                    ** no similar net **}
+dv_discrep_line {}
+dv_discrep 2 {Incorrect Instances}
+dv_discrep_line {} -ldev {M3} {} -lloc {(2.085,1.857)} {  MP(PCH)                                  } -sdev {MM3} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {B} {                                                      } -sport {g} {: } -snet {B} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {OUTPUT} {                                                 } -sport {s} {: } -snet {OUTPUT} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {13} {                                                     ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_discrep 3 {Incorrect Instances}
+dv_discrep_line {} -ldev {M2} {} -lloc {(1.825,1.857)} {  MP(PCH)                                  } -sdev {MM2} {  MP(PCH)}
+dv_discrep_line {  } -lport {g} {: } -lnet {A} {                                                      } -sport {g} {: } -snet {A} {}
+dv_discrep_line {  } -lport {s} {: } -lnet {OUTPUT} {                                                 } -sport {s} {: } -snet {OUTPUT} {}
+dv_discrep_line {  } -lport {d} {: } -lnet {VDD} {                                                    } -sport {d} {: } -snet {VDD} {}
+dv_discrep_line {  } -lport {b} {: } -lnet {13} {                                                     ** no similar net **}
+dv_discrep_line {  ** } -lnet {VDD} { **                                                 } -sport {b} {: } -snet {VDD} {}
+dv_discrep_line {}
+dv_end

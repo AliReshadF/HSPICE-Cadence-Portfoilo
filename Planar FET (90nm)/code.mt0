@@ -1,0 +1,6 @@
+$DATA1 SOURCE='HSPICE' VERSION='L-2016.06-SP1 win64' PARAM_COUNT=0
+.TITLE 'hw05 q1 90nm nmos'
+ tplh             tphl             tpd              av_power        
+ pdp              temper           alter#          
+  1.826e-010       1.866e-010       1.846e-010       3.728e-004     
+  6.883e-014        25.0000        1               

@@ -1,0 +1,8 @@
+$DATA1 SOURCE='HSPICE' VERSION='L-2016.06-SP1 win64' PARAM_COUNT=0
+.TITLE 'finfet'
+ i1               i2               i3               i4              
+ power1           power2           power3           power4          
+ avg_static_power temper           alter#          
+ -6.231e-011      -2.245e-010      -4.272e-010      -3.348e-011     
+ -5.608e-011      -2.020e-010      -3.845e-010      -3.013e-011     
+ -1.682e-010        25.0000        1               

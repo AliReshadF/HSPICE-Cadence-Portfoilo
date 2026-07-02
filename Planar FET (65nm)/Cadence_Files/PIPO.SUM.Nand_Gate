@@ -1,0 +1,85 @@
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.7-64b 11/09/2015 12:41 (sjfbm191) $
+          : sub-version  IC6.1.7-64b.78 
+Started at: 03-Jan-2026  08:20:38
+User Name : work
+Host Name : work-eda
+Directory : /home/work/Desktop/env65
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+
+                       Individual Cell Statistics - Basic Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               Instance Array   Polygon  Rect   Path   PathSeg   Text   TextDisplay   Line   Dot   Arc   Donut   Ellipse 
+---------------------------------------------------------------------------------------------------------------------------------------
+VLSI_1404/Nand_Gate/layout      4        0       0        11     0      14        5      0             0      0     0     0       0       
+tsmcN65/M1_OD/layout            0        0       0        7      0      0         0      0             0      0     0     0       0       
+tsmcN65/M1_PO/layout            0        0       0        3      0      0         0      0             0      0     0     0       0       
+tsmcN65/pch/layout              0        0       0        10     0      0         9      0             0      0     0     0       0       
+tsmcN65/pch/layout              0        0       0        12     0      0         10     0             0      0     0     0       0       
+tsmcN65/nch/layout              0        0       0        10     0      0         9      0             0      0     0     0       0       
+tsmcN65/nch/layout              0        0       0        10     0      0         9      0             0      0     0     0       0       
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Individual Cell Statistics - Advanced Objects
+---------------------------------------------------------------------------------------------------------------------------------------
+Library/Cell/View               PRBdy    OtherBdy   AreaBlkg   LayerBlkg  AreaHalo   Row   Marker   CustVia   StdVia    CdsGenVia
+---------------------------------------------------------------------------------------------------------------------------------------
+VLSI_1404/Nand_Gate/layout      0        0          0          0          0          0     0        0         4         0        
+tsmcN65/M1_OD/layout            0        0          0          0          0          0     0        0         0         0        
+tsmcN65/M1_PO/layout            0        0          0          0          0          0     0        0         0         0        
+tsmcN65/pch/layout              0        0          0          0          0          0     0        0         0         0        
+tsmcN65/pch/layout              0        0          0          0          0          0     0        0         0         0        
+tsmcN65/nch/layout              0        0          0          0          0          0     0        0         0         0        
+tsmcN65/nch/layout              0        0          0          0          0          0     0        0         0         0        
+---------------------------------------------------------------------------------------------------------------------------------------
+
+                       Statistics of Layers 
+---------------------------------------------------------------------------------------------------------------------------------------
+Cadence         Cadence         Stream  Stream   
+Layer           Purpose         Layer   Datatype  Polygon  Rect     Path     Text     TextDisplay   Line Dot Arc Donut Ellipse Pathseg
+---------------------------------------------------------------------------------------------------------------------------------------
+IP              drawing         63      63        0        0        0        24       0             0    0   0   0     0      0      
+NW              drawing         3       0         0        3        0        0        0             0    0   0   0     0      0      
+NP              drawing         26      0         0        3        0        0        0             0    0   0   0     0      0      
+M1              drawing         31      0         0        9        0        0        0             0    0   0   0     0      9      
+CO              drawing         30      0         0        11       0        0        0             0    0   0   0     0      0      
+M1              pin             131     0         0        5        0        5        0             0    0   0   0     0      0      
+PO              drawing         17      0         0        13       0        0        0             0    0   0   0     0      5      
+PDK             drawing         75      0         0        2        0        0        0             0    0   0   0     0      0      
+OD              drawing         6       0         0        13       0        0        0             0    0   0   0     0      0      
+PP              drawing         25      0         0        4        0        0        0             0    0   0   0     0      0      
+text            drawing         127     0         0        0        0        13       0             0    0   0   0     0      0      
+---------------------------------------------------------------------------------------------------------------------------------------
+
+Summary of Objects Translated:
+	Scalar Instances:		4
+	Array Instances:		0
+	Polygons:			0
+	Paths:				0
+	Rectangles:			63
+	Lines:				0
+	Arcs:				0
+	Donuts:				0
+	Dots:				0
+	Ellipses:			0
+	Boundaries:			0
+	Area Blockages:			0
+	Layer Blockages:		0
+	Area Halos:			0
+	Markers:			0
+	Rows:				0
+	Standard Vias:			4
+	Custom Vias:			0
+	CdsGen Vias:			0
+	Pathsegs:			14
+	Text:				42
+	TextDisplay:		0
+	Cells:				7
+Design Libraries: 
+
+DEFINE tsmcN65	/home/work/Desktop/env65/tsmcN65
+DEFINE VLSI_1404	/home/work/Desktop/env65/VLSI_1404

@@ -1,0 +1,30 @@
+* "simulator" "HSPICE" 
+* "version" "L-2016.06-SP1 win64"
+* "format" "HSP"
+* "rundate" "20:33:19 01/03/2026 "
+* "netlist" "code.sp "
+* "runtitle" "hw 03 soal01"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ 13 =   1.2000        
++ a =   0.            
++ b =   0.            
++ n_11_m0_d =  72.9678m       
++ n_11_m1_s =  72.9678m       
++ n_a_m0_g =  79.7323p       
++ n_a_m2_g =  96.7534p       
++ n_b_m1_g =  52.4275p       
++ n_b_m3_g = 130.3416p       
++ n_gnd_m0_b =  12.9199p       
++ n_gnd_m1_d =  70.0377p       
++ n_output_m0_s =   1.2000        
++ n_output_m2_d =   1.2000        
++ n_output_m3_s =   1.2000        
++ n_vdd_m2_s =   1.2000        
++ n_vdd_m3_d =   1.2000        
++ vdd =   1.2000        
+***   END: Saved Operating Point ***                     

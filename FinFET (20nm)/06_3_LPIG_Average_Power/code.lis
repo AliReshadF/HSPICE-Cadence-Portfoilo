@@ -1,0 +1,122 @@
+ ****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+  Copyright (c) 1986 - 2026 by Synopsys, Inc. All Rights Reserved.              
+  This software and the associated documentation are proprietary
+  to Synopsys, Inc. This software may only be used in accordance
+  with the terms and conditions of a written license agreement with
+  Synopsys, Inc. All other use, reproduction, or distribution of
+  this software is strictly prohibited.
+  Input File: code.sp                                                           
+  Command line options: C:\synopsys\Hspice_L-2016.06-SP1\WIN64\hspice.com -i code.sp -o C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\06_3_LPIG_Average_Power\code.lis
+  lic:  
+  lic: FLEXlm: v11.2.1 
+  lic: USER:   Ali Reshad           HOSTNAME: AliReshad 
+  lic: HOSTID: "00155dfd7c00"       PID:      1824 
+  lic: Using FLEXlm license file: 
+  lic: 27000@AliReshad 
+  lic: Checkout 1 hspice 
+  lic: License/Maintenance for hspice will expire on 30-dec-2030/2019.2019 
+  lic: 1(in_use)/99(total) FLOATING license(s) on SERVER 27000@AliReshad 
+  lic:   
+  **warning** Warning(s) associated with encrypted block(s) were suppressed due to encrypted content.
+
+ Loading pVA library C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\06_3_LPIG_Average_Power\code.pvadir\pvaRTL_win64.dll...
+  **info** (code.sp:44) DC voltage reset to initial transient source value in source 0:vinput1. new dc=0.0000D+00
+ **info** *pvaI* Creating VA module (PFinFETIGtg_module) for instance XP8.X1 with gmd reduction
+
+ **info** *pvaI*        termCount=6 diwSize=19 probeSize=29 Qsize=0 Isize=4
+
+ End of GMD creation on Thu May 14 22:37:21 2026	
+
+
+ **info** *pvaI* Creating VA module (NFinFETIGtg_module) for instance XN4.X1 with gmd reduction
+
+ **info** *pvaI*        termCount=6 diwSize=19 probeSize=28 Qsize=0 Isize=4
+
+ End of GMD creation on Thu May 14 22:37:21 2026	
+
+
+  
+      
+ *****************************************************************
+ ******  option summary
+ ******
+ runlvl  = 3         bypass  = 2.0000    
+  Opening plot unit= 79
+ file=C:\AccademicFiles\AdvancedDigitalElectronic\HWs\HW03\Codes\06_3_LPIG_Average_Power\code.pa0
+
+1****** HSPICE -- L-2016.06-SP1 win64 (Aug 24 2016) ******                      
+ ******  
+ finfet
+
+ ****** operating point information tnom=  25.000 temp=  25.000 ******
+ ****** operating point status is voltage   simulation time is     0.     
+     node    =voltage       node    =voltage       node    =voltage
+
+ + 0:a       =   0.       0:anot    =   0.9000   0:b       =   0.     
+ + 0:bnot    =   0.9000   0:high    =   1.1000   0:loww    =  -0.2000 
+ + 0:out     = 2.236e-06  0:vaa     = 1.122e-06  0:vbb     =   0.9000 
+ + 0:vdd     =   0.9000 
+
+ **info** *pvaI* minimum timestep = 5e-021
+
+ ******
+ finfet
+
+ ****** transient analysis tnom=  25.000 temp=  25.000 ******
+ av_power=-2.4907e-008  from= 1.0000e-009     to= 1.0000e-006
+ tplh_1= 2.6303e-011  targ= 1.2758e-009   trig= 1.2495e-009
+ tplh_2= 2.6536e-011  targ= 2.5260e-009   trig= 2.4995e-009
+ tplh_3= 2.5325e-011  targ= 3.0248e-009   trig= 2.9995e-009
+ tplh_4= 2.5660e-011  targ= 3.7752e-009   trig= 3.7495e-009
+ tphl_1= 2.7216e-011  targ= 2.2767e-009   trig= 2.2495e-009
+ tphl_2= 2.6565e-011  targ= 2.7761e-009   trig= 2.7495e-009
+ tphl_3= 2.7582e-011  targ= 3.5271e-009   trig= 3.4995e-009
+ tphl_4= 2.6199e-011  targ= 4.0257e-009   trig= 3.9995e-009
+ tpd= 2.7582e-011
+ pdp=-6.8697e-019
+
+          ***** job concluded
+ ******  
+ finfet
+
+ ****** job statistics summary tnom=  25.000 temp=  25.000 ******
+
+  ******  HSPICE Threads Information  ******
+
+  Command Line Threads Count :     1
+  Available CPU Count        :    12
+  Actual Threads Count       :     1
+
+
+  ******  Circuit Statistics  ******
+  # nodes       =      88 # elements   =      53
+  # resistors   =       4 # capacitors =       1 # inductors   =       0
+  # mutual_inds =       0 # vccs       =       0 # vcvs        =       8
+  # cccs        =       0 # ccvs       =       0 # volt_srcs   =       8
+  # curr_srcs   =       0 # diodes     =       0 # bjts        =       0
+  # jfets       =       0 # mosfets    =      24 # U elements  =       0
+  # T elements  =       0 # W elements =       0 # B elements  =       0
+  # S elements  =       0 # P elements =       0 # va device   =       8
+  # vector_srcs =       0 # N elements =       0
+
+
+  ******  Runtime Statistics (seconds)  ******
+
+  analysis           time    # points   tot. iter  conv.iter
+  op point           0.01           1          25
+  transient          0.14      200001        1079         374 rev=        10
+  readin             0.04
+  errchk             0.00
+  setup              0.01
+  output             0.00
+
+
+           peak memory used         55.57 megabytes
+           total cpu time            0.20 seconds
+           total elapsed time        0.32 seconds
+           job started at     22:37:21 05/14/2026
+           job ended   at     22:37:21 05/14/2026
+
+
+  lic: Release hspice token(s) 
+ lic: total license checkout elapse time:        0.12(s)

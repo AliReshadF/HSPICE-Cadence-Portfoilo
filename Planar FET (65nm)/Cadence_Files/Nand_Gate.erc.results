@@ -1,0 +1,33 @@
+Nand_Gate 1000
+mnpg
+0 0 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+MOS connected to both power and ground
+mppg
+0 0 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+MOS connected to both power and ground
+floating.nxwell_float
+1 1 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+Floating nxwell_float is not allowed
+p 1 6
+CN Nand_Gate c 1 0 0 1 0 0
+1415 2262
+1430 2262
+1430 1637
+2540 1637
+2540 2742
+1415 2742
+floating.psub
+0 0 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+Floating psub is not allowed
+npvss49
+0 0 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+ntap connected to GROUND
+ppvdd49
+0 0 2 Jan  3 08:19:43 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+ptap connected to POWER

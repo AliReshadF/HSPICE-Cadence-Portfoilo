@@ -1,0 +1,43 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  VLSI_1404
+* Top Cell Name: Simple_Function
+* View Name:     schematic
+* Netlisted on:  Jan  4 02:21:49 2026
+************************************************************************
+
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: VLSI_1404
+* Cell Name:    Nand_Gate
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT Nand_Gate A B Gnd Output Vdd
+*.PININFO A:I B:I Gnd:I Vdd:I Output:O
+MM1 net13 B Gnd Gnd nch l=60n w=240.0n m=1
+MM0 Output A net13 Gnd nch l=60n w=240.0n m=1
+MM3 Output B Vdd Vdd pch l=60n w=240.0n m=1
+MM2 Output A Vdd Vdd pch l=60n w=240.0n m=1
+.ENDS
+
+************************************************************************
+* Library Name: VLSI_1404
+* Cell Name:    Simple_Function
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT Simple_Function A B C F Gnd Vdd
+*.PININFO A:I B:I C:I Gnd:I Vdd:I F:O
+XI2 net16 net15 Gnd F Vdd / Nand_Gate
+XI1 C B Gnd net15 Vdd / Nand_Gate
+XI0 A B Gnd net16 Vdd / Nand_Gate
+.ENDS
+

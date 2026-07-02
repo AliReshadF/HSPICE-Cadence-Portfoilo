@@ -1,0 +1,41 @@
+Simple_Function 1000
+mnpg
+0 0 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+MOS connected to both power and ground
+mppg
+0 0 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+MOS connected to both power and ground
+floating.nxwell_float
+1 1 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+Floating nxwell_float is not allowed
+p 1 14
+CN Simple_Function c 1 0 0 1 0 0
+2360 4460
+2375 4460
+2375 3835
+3485 3835
+3485 4460
+3500 4460
+3500 3835
+4610 3835
+4610 4460
+4625 4460
+4625 3835
+5735 3835
+5735 4940
+2360 4940
+floating.psub
+0 0 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+Floating psub is not allowed
+npvss49
+0 0 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+ntap connected to GROUND
+ppvdd49
+0 0 2 Jan  4 02:21:50 2026                                                      
+Rule File Pathname: /home/work/Desktop/env65/Calibre/RUN/_calibre.lvs_
+ptap connected to POWER

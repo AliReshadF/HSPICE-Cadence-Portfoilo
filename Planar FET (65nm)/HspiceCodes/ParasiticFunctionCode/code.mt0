@@ -1,0 +1,38 @@
+$DATA1 SOURCE='HSPICE' VERSION='L-2016.06-SP1 win64' PARAM_COUNT=0
+.TITLE 'hw 03 soal01'
+ av_power         tphl_1           tphl_2           tphl_3          
+ tphl_4           tphl_5           tphl_6           tphl_7          
+ tphl_8           tphl_9           tphl_10          tphl_11         
+ tphl_12          tphl_13          tphl_14          tphl_15         
+ tphl_16          tplh_1           tplh_2           tplh_3          
+ tplh_4           tplh_5           tplh_6           tplh_7          
+ tplh_8           tplh_9           tplh_10          tplh_11         
+ tplh_12          tplh_13          tplh_14          tplh_15         
+ tplh_16          tpd              pdp              stpow01         
+ stpow02          stpow03          stpow04          stpow05         
+ stpow06          stpow07          stpow08          stpow09         
+ stpow10          stpow11          stpow12          stpow13         
+ stpow14          stpow15          stpow16          stpow17         
+ stpow18          stpow19          stpow20          stpow21         
+ stpow22          stpow23          stpow24          stpow25         
+ stpow26          stpow27          stpow28          stpow29         
+ stpow30          stpow31          stpow32          stpow33         
+ static_power     temper           alter#          
+  1.234e-006       3.971e-011       4.005e-011       2.957e-011     
+  2.636e-011       4.054e-011       3.912e-011       3.590e-011     
+  3.997e-011       4.000e-011       2.964e-011       4.398e-011     
+  2.632e-011       4.013e-011       4.400e-011       4.400e-011     
+  2.942e-011       3.944e-011       4.645e-011       4.166e-011     
+  4.093e-011       3.510e-011       4.440e-011       3.511e-011     
+  3.116e-011       3.914e-011       4.430e-011       4.588e-011     
+  4.213e-011       3.461e-011       3.079e-011       3.343e-011     
+  3.343e-011       4.645e-011       5.730e-017       6.411e-008     
+  6.730e-007       2.830e-008       8.247e-009       1.593e-009     
+  1.376e-008       5.601e-008       9.467e-010       5.576e-008     
+  2.464e-008       1.678e-007       3.752e-007       5.968e-008     
+  1.722e-006       3.143e-009       2.604e-008       1.441e-007     
+  1.291e-009       2.775e-008       1.426e-008       1.464e-007     
+  1.311e-008       2.374e-008       5.805e-010       5.137e-008     
+  2.551e-008       1.543e-009       2.650e-008       2.602e-008     
+  2.544e-008       2.601e-008       2.665e-006       4.561e-009     
+  1.971e-007        25.0000        1               
